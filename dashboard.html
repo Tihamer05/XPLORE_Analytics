@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XPLORE Interactive Analytics</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>XPLORE Analytics</h1>
+            <p>Interactive Survey Insights & Demographics</p>
+            
+            <div class="filters">
+                <div class="filter-group">
+                    <label for="genderFilter">Szűrés Nem szerint:</label>
+                    <select id="genderFilter">
+                        <option value="All">Mindenki</option>
+                        <option value="Nő">Nő</option>
+                        <option value="Férfi">Férfi</option>
+                        <option value="Nem szeretném megadni">Egyéb / Nem adta meg</option>
+                    </select>
+                </div>
+            </div>
+        </header>
+
+        <div class="dashboard-grid">
+            <div class="card">
+                <h2>Age Distribution</h2>
+                <div id="ageChart" class="chart-container"></div>
+            </div>
+            
+            <div class="card">
+                <h2>Platform Discovery</h2>
+                <div id="platformChart" class="chart-container"></div>
+            </div>
+
+            <div class="card">
+                <h2>Spending Readiness</h2>
+                <div id="spendingChart" class="chart-container"></div>
+            </div>
+
+            <div class="card wide">
+                <h2>User Motivations</h2>
+                <div id="motivationChart" class="chart-container"></div>
+            </div>
+
+            <div class="card wide">
+                <h2>Task Enjoyment Breakdown</h2>
+                <div id="taskHeatmap" class="chart-container"></div>
+            </div>
+
+            <div class="card wide">
+                <h2>Preferred Game Modes</h2>
+                <div id="gameModeChart" class="chart-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- The logic is now correctly linked here from main.js -->
+    <script src="main.js"></script>
+</body>
+</html>
